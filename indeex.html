@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Еліктеу сөздер - Толық оқулық</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        .loading-spinner { border-top-color: #4f46e5; animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); }
+        .gradient-text { background: linear-gradient(135deg, #4f46e5, #9333ea); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .tab-content { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+<div id="app" class="max-w-6xl mx-auto px-4 py-8">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row justify-between items-center mb-12 border-b pb-6 gap-6">
+        <div>
+            <h1 class="text-4xl font-black gradient-text uppercase tracking-tighter">Еліктеу Сөздер</h1>
+            <p class="text-slate-500 font-medium">Тіл байлығы мен бейнелілігін меңгеріңіз</p>
+        </div>
+        <nav class="flex flex-wrap justify-center gap-2">
+            <button onclick="switchTab('theory')" class="tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-indigo-600 text-white shadow-lg shadow-indigo-200">Теория</button>
+            <button onclick="switchTab('examples')" class="tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-white text-indigo-600 border border-indigo-100">Мысалдар</button>
+            <button onclick="switchTab('ai')" class="tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-white text-indigo-600 border border-indigo-100">AI Бейне</button>
+            <button onclick="switchTab('test')" class="tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-white text-indigo-600 border border-indigo-100">Тест</button>
+            <button onclick="switchTab('admin')" class="tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-orange-50 text-orange-700 border border-orange-200">🛠 Админ</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Tab: Theory -->
+        <section id="theory-tab" class="tab-content">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                    <div class="glass-card p-8 rounded-3xl shadow-xl">
+                        <h2 class="text-2xl font-bold mb-4 text-indigo-700">Еліктеу сөздер дегеніміз не?</h2>
+                        <p class="text-slate-600 mb-4 leading-relaxed">
+                            Қоршаған ортадағы түрлі құбылыстардың, заттардың дыбыстарына немесе олардың іс-әрекетіне, қимыл-қозғалысына еліктеуден туған сөздерді <b>еліктеу сөздер</b> деп атаймыз.
+                        </p>
+                        <div class="grid grid-cols-1 gap-4">
+                            <div class="p-5 bg-blue-50 rounded-2xl border-l-4 border-blue-500">
+                                <h4 class="font-black text-blue-800 uppercase text-sm mb-1">1. Дыбыстық еліктеуіштер</h4>
+                                <p class="text-sm">Есту мүшесі арқылы қабылданатын дыбыстарды бейнелейді. Мысалы: <i>тарыс-тұрыс, гүрс, сыңғыр.</i></p>
+                            </div>
+                            <div class="p-5 bg-emerald-50 rounded-2xl border-l-4 border-emerald-500">
+                                <h4 class="font-black text-emerald-800 uppercase text-sm mb-1">2. Бейнелік еліктеуіштер</h4>
+                                <p class="text-sm">Көру мүшесі арқылы қабылданатын заттардың қимылын, түрін бейнелейді. Мысалы: <i>жалт-жұлт, маң-маң, состиып.</i></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-indigo-50 p-6 rounded-3xl border border-indigo-100 italic">
+                        <p class="text-indigo-800">"Еліктеу сөздер тілдің экспрессивтік бояуын арттырып, суреттілікті күшейтеді. Олар көбіне етістіктермен (гүрс ете түсті, жалт қарады) тіркесіп келеді."</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4 text-indigo-700">Грамматикалық ерекшеліктері</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="bg-indigo-100 text-indigo-600 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-1">1</span>
+                            <p class="text-sm">Көбінесе қос сөз түрінде келеді: <i>арс-арс, жылт-жылт.</i></p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="bg-indigo-100 text-indigo-600 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-1">2</span>
+                            <p class="text-sm">"Ет", "де" көмекші етістіктерімен тіркесіп жұмсалады: <i>шарт ете қалды.</i></p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="bg-indigo-100 text-indigo-600 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-1">3</span>
+                            <p class="text-sm">Сөйлем ішінде көбінесе пысықтауыш немесе баяндауыш қызметін атқарады.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: Examples -->
+        <section id="examples-tab" class="tab-content hidden">
+            <div class="mb-8 flex justify-between items-end">
+                <div>
+                    <h2 class="text-3xl font-black">Сөздік қоры</h2>
+                    <p class="text-slate-500">Төмендегі сөздерді тыңдап, бейнесін көріңіз</p>
+                </div>
+                <span id="word-count" class="bg-indigo-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">0 материал</span>
+            </div>
+            <div id="example-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Data injected here -->
+            </div>
+        </section>
+
+        <!-- Tab: AI -->
+        <section id="ai-tab" class="tab-content hidden text-center max-w-2xl mx-auto">
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100">
+                <h2 class="text-2xl font-bold mb-2">ЖИ арқылы елестету</h2>
+                <p class="text-slate-500 mb-8">Сөзді жазыңыз, ал ЖИ оны суретке айналдырады</p>
+                <div class="flex gap-2 mb-6 p-2 bg-slate-50 rounded-2xl">
+                    <input type="text" id="ai-prompt" placeholder="Мысалы: Найзағайдың жарқылы" class="flex-1 p-3 bg-transparent outline-none focus:ring-0">
+                    <button onclick="generateImage()" class="bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-indigo-700 transition shadow-lg">Салу</button>
+                </div>
+                <div id="ai-container" class="aspect-square bg-slate-100 rounded-2xl flex items-center justify-center overflow-hidden relative group">
+                    <img id="ai-result" class="hidden w-full h-full object-cover">
+                    <div id="ai-loader" class="hidden loading-spinner w-12 h-12 border-4 border-indigo-200 rounded-full"></div>
+                    <div id="ai-placeholder" class="text-center p-8">
+                        <i class="fas fa-magic text-4xl text-slate-300 mb-4"></i>
+                        <p class="text-slate-400 font-medium">Сөзді жоғарыда жазыңыз</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: Test -->
+        <section id="test-tab" class="tab-content hidden">
+            <div id="quiz-container" class="max-w-2xl mx-auto bg-white p-10 rounded-3xl shadow-2xl border border-indigo-50">
+                <div id="quiz-start">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-graduation-cap text-3xl text-indigo-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-black mb-2">Біліміңді тексер</h2>
+                        <p class="text-slate-500">Еліктеу сөздер тақырыбы бойынша тест</p>
+                    </div>
+                    <button onclick="startQuiz()" class="w-full bg-indigo-600 text-white py-4 rounded-2xl font-bold text-lg hover:bg-indigo-700 transition shadow-xl shadow-indigo-200">Тестті бастау</button>
+                </div>
+                <div id="quiz-active" class="hidden">
+                    <div class="flex justify-between items-center mb-8">
+                        <span id="quiz-progress" class="text-xs font-black uppercase text-indigo-500 tracking-widest">Сұрақ 1/5</span>
+                        <div class="w-24 h-2 bg-slate-100 rounded-full overflow-hidden">
+                            <div id="quiz-bar" class="h-full bg-indigo-600 transition-all" style="width: 20%"></div>
+                        </div>
+                    </div>
+                    <h3 id="quiz-question" class="text-xl font-bold mb-8">Сұрақ мәтіні осында болады?</h3>
+                    <div id="quiz-options" class="space-y-3">
+                        <!-- Options injected here -->
+                    </div>
+                </div>
+                <div id="quiz-result" class="hidden text-center">
+                    <h2 class="text-4xl font-black mb-4">Нәтиже</h2>
+                    <p id="quiz-score" class="text-2xl font-bold text-indigo-600 mb-8">0/5</p>
+                    <button onclick="resetQuiz()" class="bg-slate-900 text-white px-10 py-3 rounded-xl font-bold">Қайталау</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: Admin Panel -->
+        <section id="admin-tab" class="tab-content hidden">
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Form -->
+                <div class="bg-white p-8 rounded-3xl shadow-xl border border-orange-100 h-fit sticky top-8">
+                    <h3 class="text-xl font-bold mb-6 text-orange-700 flex items-center gap-2">
+                        <i class="fas fa-plus-circle"></i> Жаңа материал
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <label class="block text-[10px] font-black mb-2 uppercase text-slate-400">Сөз (М: Гүрс-гүрс)</label>
+                            <input type="text" id="new-word" class="w-full p-4 rounded-xl border-2 border-slate-50 bg-slate-50 outline-none focus:border-orange-500 transition">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black mb-2 uppercase text-slate-400">Түрі</label>
+                            <select id="new-type" class="w-full p-4 rounded-xl border-2 border-slate-50 bg-slate-50 outline-none">
+                                <option value="Дыбыстық">Дыбыстық</option>
+                                <option value="Бейнелік">Бейнелік</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black mb-2 uppercase text-orange-600">Аудио файл</label>
+                            <input type="file" id="new-audio-file" accept="audio/*" class="w-full text-xs text-slate-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-orange-50 file:text-orange-700 hover:file:bg-orange-100 cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black mb-2 uppercase text-slate-400">YouTube ID</label>
+                            <input type="text" id="new-video" placeholder="dQw4w9WgXcQ" class="w-full p-4 rounded-xl border-2 border-slate-50 bg-slate-50 outline-none focus:border-orange-500 transition">
+                        </div>
+                        <button onclick="addWord()" id="save-btn" class="w-full bg-orange-600 text-white py-4 rounded-2xl font-bold hover:bg-orange-700 transition shadow-xl shadow-orange-100">Сақтау</button>
+                    </div>
+                </div>
+
+                <!-- List -->
+                <div class="lg:col-span-2 bg-white rounded-3xl shadow-xl border overflow-hidden">
+                    <div class="p-6 border-b flex justify-between items-center bg-slate-50">
+                        <h3 class="font-bold text-slate-700 uppercase text-xs tracking-widest">Тізімді басқару</h3>
+                        <button onclick="clearStorage()" class="text-xs text-red-500 font-bold hover:bg-red-50 px-3 py-1 rounded-lg transition">Барлығын өшіру</button>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead class="bg-slate-50 text-[10px] font-black uppercase text-slate-400">
+                                <tr>
+                                    <th class="p-6">Сөз</th>
+                                    <th class="p-6">Түрі</th>
+                                    <th class="p-6 text-center">Аудио</th>
+                                    <th class="p-6 text-center">Әрекет</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-table-body">
+                                <!-- Admin rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Video -->
+    <div id="video-modal" class="fixed inset-0 bg-slate-900/90 hidden z-50 flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl overflow-hidden w-full max-w-4xl relative shadow-2xl">
+            <button onclick="closeVideo()" class="absolute top-4 right-4 bg-red-500 text-white w-10 h-10 rounded-full flex items-center justify-center z-10 hover:rotate-90 transition duration-300">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="video-frame-container" class="aspect-video bg-black"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const apiKey = ""; 
+    
+    const defaultData = [
+        { id: 1, word: 'Гүрс-гүрс', type: 'Дыбыстық', audio: '', video: 'X9S6tX4v_mU' },
+        { id: 2, word: 'Жалт-жұлт', type: 'Бейнелік', audio: '', video: 'fH9vS7zJ08s' },
+        { id: 3, word: 'Сыңғыр-сыңғыр', type: 'Дыбыстық', audio: '', video: '7_zK-BghT78' },
+        { id: 4, word: 'Маң-маң', type: 'Бейнелік', audio: '', video: '' },
+        { id: 5, word: 'Тарс-тұрс', type: 'Дыбыстық', audio: '', video: '' },
+        { id: 6, word: 'Дір-дір', type: 'Бейнелік', audio: '', video: '' }
+    ];
+
+    let wordData = JSON.parse(localStorage.getItem('elikteu_v2_data')) || defaultData;
+
+    function switchTab(tabId) {
+        document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+        document.getElementById(tabId + '-tab').classList.remove('hidden');
+        
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.className = "tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-white text-indigo-600 border border-indigo-100";
+        });
+        const currentBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => b.innerText.toLowerCase().includes(tabId === 'theory' ? 'теория' : tabId));
+        if(currentBtn) currentBtn.className = "tab-btn px-5 py-2 rounded-xl font-bold transition-all bg-indigo-600 text-white shadow-lg shadow-indigo-200";
+
+        if(tabId === 'examples') renderExamples();
+        if(tabId === 'admin') renderAdmin();
+    }
+
+    const toBase64 = file => new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = error => reject(error);
+    });
+
+    async function addWord() {
+        const word = document.getElementById('new-word').value;
+        const type = document.getElementById('new-type').value;
+        const video = document.getElementById('new-video').value;
+        const audioFile = document.getElementById('new-audio-file').files[0];
+        const saveBtn = document.getElementById('save-btn');
+
+        if(!word) return;
+
+        let audioData = "";
+        if(audioFile) {
+            saveBtn.disabled = true;
+            saveBtn.innerText = "Жүктелуде...";
+            audioData = await toBase64(audioFile);
+        }
+
+        wordData.push({ id: Date.now(), word, type, audio: audioData, video });
+        saveData();
+        renderAdmin();
+        
+        document.getElementById('new-word').value = '';
+        document.getElementById('new-video').value = '';
+        document.getElementById('new-audio-file').value = '';
+        saveBtn.disabled = false;
+        saveBtn.innerText = "Сақтау";
+    }
+
+    function deleteWord(id) {
+        wordData = wordData.filter(item => item.id !== id);
+        saveData();
+        renderAdmin();
+    }
+
+    function saveData() {
+        localStorage.setItem('elikteu_v2_data', JSON.stringify(wordData));
+    }
+
+    function clearStorage() {
+        if(confirm("Өшіруді растайсыз ба?")) {
+            wordData = [];
+            localStorage.removeItem('elikteu_v2_data');
+            renderAdmin();
+        }
+    }
+
+    function renderAdmin() {
+        const tbody = document.getElementById('admin-table-body');
+        tbody.innerHTML = '';
+        wordData.forEach((item) => {
+            tbody.innerHTML += `
+                <tr class="border-b hover:bg-slate-50 transition">
+                    <td class="p-6 font-bold text-slate-800">${item.word}</td>
+                    <td class="p-6"><span class="text-[10px] font-black px-3 py-1 rounded-full ${item.type === 'Дыбыстық' ? 'bg-blue-100 text-blue-700' : 'bg-emerald-100 text-emerald-700'}">${item.type}</span></td>
+                    <td class="p-6 text-center">
+                        ${item.audio ? '<i class="fas fa-volume-up text-indigo-500"></i>' : '<i class="fas fa-minus text-slate-300"></i>'}
+                    </td>
+                    <td class="p-6 text-center">
+                        <button onclick="deleteWord(${item.id})" class="w-8 h-8 rounded-lg text-red-400 hover:bg-red-50 hover:text-red-600 transition"><i class="fas fa-trash-alt"></i></button>
+                    </td>
+                </tr>
+            `;
+        });
+    }
+
+    function renderExamples() {
+        const grid = document.getElementById('example-grid');
+        const counter = document.getElementById('word-count');
+        grid.innerHTML = '';
+        counter.innerText = `${wordData.length} материал`;
+
+        wordData.forEach(item => {
+            const card = document.createElement('div');
+            card.className = "bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 relative overflow-hidden group";
+            card.innerHTML = `
+                <div class="absolute top-0 left-0 w-1 h-full ${item.type === 'Дыбыстық' ? 'bg-blue-500' : 'bg-emerald-500'}"></div>
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-400 bg-slate-50 px-2 py-1 rounded">${item.type}</span>
+                    <div class="flex gap-1">
+                        ${item.video ? `<button onclick="openVideo('${item.video}')" class="w-10 h-10 rounded-full bg-red-50 text-red-500 flex items-center justify-center hover:bg-red-500 hover:text-white transition"><i class="fab fa-youtube"></i></button>` : ''}
+                        ${item.audio ? `<button onclick="playLocalAudio('${item.id}')" class="w-10 h-10 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center hover:bg-indigo-600 hover:text-white transition"><i class="fas fa-play"></i></button>` : ''}
+                    </div>
+                </div>
+                <h3 class="text-2xl font-black mb-2 text-slate-800">${item.word}</h3>
+                <p class="text-sm text-slate-500 italic">${item.type === 'Дыбыстық' ? 'Есту арқылы' : 'Көру арқылы'} қабылданады</p>
+                <div class="mt-6 pt-6 border-t border-slate-50 flex items-center justify-between text-xs font-bold text-indigo-500 opacity-0 group-hover:opacity-100 transition">
+                    Сөйлемде пысықтауыш <i class="fas fa-arrow-right"></i>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    }
+
+    function playLocalAudio(id) {
+        const item = wordData.find(i => i.id == id);
+        if(item && item.audio) new Audio(item.audio).play();
+    }
+
+    function openVideo(id) {
+        const modal = document.getElementById('video-modal');
+        const container = document.getElementById('video-frame-container');
+        container.innerHTML = `<iframe width="100%" height="100%" src="https://www.youtube.com/embed/${id}?autoplay=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+        modal.classList.remove('hidden');
+    }
+
+    function closeVideo() {
+        document.getElementById('video-modal').classList.add('hidden');
+        document.getElementById('video-frame-container').innerHTML = '';
+    }
+
+    const quizQuestions = [
+        { q: "Дыбыстық еліктеуіш сөзді табыңыз:", a: ["Маң-маң", "Гүрс", "Жалт"], c: 1 },
+        { q: "Бейнелік еліктеуіш сөз қайсы?", a: ["Сыңғыр", "Тақ-тақ", "Мелшиіп"], c: 2 },
+        { q: "'Жарқ-жұрық' еліктеуіштің қай түріне жатады?", a: ["Дыбыстық", "Бейнелік", "Екеуі де емес"], c: 1 },
+        { q: "Еліктеу сөздер көбінесе қай етістікпен тіркеседі?", a: ["Бар", "Кел", "Ет/Де"], c: 2 },
+        { q: "Найзағайдың дыбысына еліктеу сөзі:", a: ["Жарқ", "Күркір", "Сылдыр"], c: 1 }
+    ];
+
+    let currentQ = 0;
+    let score = 0;
+
+    function startQuiz() {
+        document.getElementById('quiz-start').classList.add('hidden');
+        document.getElementById('quiz-active').classList.remove('hidden');
+        showQuestion();
+    }
+
+    function showQuestion() {
+        const q = quizQuestions[currentQ];
+        document.getElementById('quiz-progress').innerText = `Сұрақ ${currentQ + 1}/5`;
+        document.getElementById('quiz-bar').style.width = `${(currentQ + 1) * 20}%`;
+        document.getElementById('quiz-question').innerText = q.q;
+        const opts = document.getElementById('quiz-options');
+        opts.innerHTML = '';
+        q.a.forEach((opt, i) => {
+            const btn = document.createElement('button');
+            btn.className = "w-full p-4 text-left border-2 border-slate-100 rounded-2xl hover:border-indigo-600 hover:bg-indigo-50 transition font-medium flex justify-between items-center group";
+            btn.innerHTML = `<span>${opt}</span> <i class="fas fa-chevron-right text-slate-200 group-hover:text-indigo-600 transition"></i>`;
+            btn.onclick = () => checkAnswer(i);
+            opts.appendChild(btn);
+        });
+    }
+
+    function checkAnswer(i) {
+        if(i === quizQuestions[currentQ].c) score++;
+        currentQ++;
+        if(currentQ < quizQuestions.length) {
+            showQuestion();
+        } else {
+            showResult();
+        }
+    }
+
+    function showResult() {
+        document.getElementById('quiz-active').classList.add('hidden');
+        document.getElementById('quiz-result').classList.remove('hidden');
+        document.getElementById('quiz-score').innerText = `${score} / 5`;
+    }
+
+    function resetQuiz() {
+        currentQ = 0;
+        score = 0;
+        document.getElementById('quiz-result').classList.add('hidden');
+        document.getElementById('quiz-start').classList.remove('hidden');
+    }
+
+    async function generateImage() {
+        const prompt = document.getElementById('ai-prompt').value;
+        if(!prompt) return;
+        const loader = document.getElementById('ai-loader');
+        const img = document.getElementById('ai-result');
+        const placeholder = document.getElementById('ai-placeholder');
+        loader.classList.remove('hidden');
+        img.classList.add('hidden');
+        placeholder.classList.add('hidden');
+        try {
+            const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key=${apiKey}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ instances: [{ prompt: prompt + ", high definition, artistic style, Kazakh culture vibe" }], parameters: { sampleCount: 1 } })
+            });
+            const result = await response.json();
+            img.src = `data:image/png;base64,${result.predictions[0].bytesBase64Encoded}`;
+            img.classList.remove('hidden');
+            loader.classList.add('hidden');
+        } catch (e) {
+            loader.classList.add('hidden');
+            placeholder.innerText = "Қате орын алды.";
+            placeholder.classList.remove('hidden');
+        }
+    }
+
+    window.onload = () => {
+        renderExamples();
+        renderAdmin();
+    };
+</script>
+
+</body>
+</html>
